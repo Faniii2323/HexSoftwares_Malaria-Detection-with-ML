@@ -1,0 +1,13 @@
+Technology used:
+
+- Python
+- Google Colab
+- TensorFlow / Keras
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Pillow
+- Kaggle API
+
+Dataset Link: https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria
